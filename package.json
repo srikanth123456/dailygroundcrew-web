@@ -16,6 +16,13 @@
     "clsx": "^2.1.1",
     "tailwind-merge": "^2.5.2"
   },
+  "browserslist": [
+    "chrome >= 90",
+    "firefox >= 90",
+    "safari >= 14",
+    "edge >= 90",
+    "opera >= 76"
+  ],
   "devDependencies": {
     "@types/node": "^20.14.2",
     "@types/react": "^18.3.3",

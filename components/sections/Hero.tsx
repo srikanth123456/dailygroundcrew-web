@@ -1,4 +1,3 @@
-"use client";
 import Link from "next/link";
 import { ArrowRight, Star, CheckCircle, Download, Gift } from "lucide-react";
 import AppImage from "@/components/ui/AppImage";
