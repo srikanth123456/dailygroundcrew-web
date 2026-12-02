@@ -79,6 +79,8 @@ export default function Testimonials() {
             className="relative bg-white rounded-3xl shadow-card-hover p-8 md:p-12 border border-gray-100"
             onMouseEnter={() => setAutoPlay(false)}
             onMouseLeave={() => setAutoPlay(true)}
+            aria-live="polite"
+            aria-atomic="true"
           >
             <Quote className="absolute top-8 right-8 w-12 h-12 text-primary-100" aria-hidden />
 
@@ -115,13 +117,12 @@ export default function Testimonials() {
 
             {/* Navigation */}
             <div className="flex items-center justify-between mt-8 pt-6 border-t border-gray-100">
-              <div className="flex gap-2" role="tablist" aria-label="Testimonials navigation">
+              <div className="flex gap-2" aria-label="Testimonials navigation" role="group">
                 {TESTIMONIALS.map((_, i) => (
                   <button
                     key={i}
-                    role="tab"
-                    aria-selected={i === active}
-                    aria-label={`View testimonial ${i + 1}`}
+                    aria-label={`View testimonial ${i + 1} of ${TESTIMONIALS.length}`}
+                    aria-current={i === active ? "true" : undefined}
                     onClick={() => { setActive(i); setAutoPlay(false); }}
                     className={`h-2 rounded-full transition-all duration-300 ${
                       i === active ? "w-8 bg-primary" : "w-2 bg-gray-200 hover:bg-gray-300"

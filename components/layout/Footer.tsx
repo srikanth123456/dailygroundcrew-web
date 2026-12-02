@@ -2,7 +2,6 @@
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import AppImage from "@/components/ui/AppImage";
-import VisitCounter from "@/components/ui/VisitCounter";
 
 const QUICK_LINKS = [
   { label: "Features",      href: "/#features" },
@@ -122,7 +121,7 @@ export default function Footer() {
 
           {/* Quick links */}
           <div>
-            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/50 mb-4">Quick Links</h3>
+            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/70 mb-4">Quick Links</h3>
             <ul className="space-y-2.5">
               {QUICK_LINKS.map(l => (
                 <li key={l.href}>
@@ -136,7 +135,7 @@ export default function Footer() {
 
           {/* Solutions */}
           <div>
-            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/50 mb-4">Solutions</h3>
+            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/70 mb-4">Solutions</h3>
             <ul className="space-y-2.5">
               {FOR_USERS.map(l => (
                 <li key={l.label}>
@@ -150,7 +149,7 @@ export default function Footer() {
 
           {/* Support */}
           <div className="col-span-2 lg:col-span-1">
-            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/50 mb-4">Support</h3>
+            <h3 className="font-semibold text-sm uppercase tracking-wider text-white/70 mb-4">Support</h3>
             <ul className="grid grid-cols-2 lg:grid-cols-1 gap-2.5 lg:space-y-2.5">
               {SUPPORT_LINKS.map(l => (
                 <li key={l.label}>
@@ -161,7 +160,7 @@ export default function Footer() {
               ))}
             </ul>
             <div className="mt-5 space-y-1.5">
-              <p className="text-white/50 text-xs uppercase tracking-wider">Contact</p>
+              <p className="text-white/70 text-xs uppercase tracking-wider">Contact</p>
               <a href="https://wa.me/919014704750" className="text-white/75 hover:text-white text-sm block transition-colors">
                 +91 90147 •••••
               </a>
@@ -177,23 +176,22 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-xl py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex flex-col sm:flex-row items-center gap-2">
-            <p className="text-white/50 text-sm text-center sm:text-left">
+            <p className="text-white/70 text-sm text-center sm:text-left">
               © 2026 DailyGroundCrew. All rights reserved.
             </p>
-            <VisitCounter />
           </div>
           <div className="flex flex-col sm:flex-row items-center gap-3">
-            <p className="text-white/40 text-xs text-center">
+            <p className="text-white/60 text-xs text-center">
               This site uses essential cookies only. See our{" "}
-              <Link href="/privacy" className="text-white/60 hover:text-white underline transition-colors">
+              <Link href="/privacy" className="text-white/80 hover:text-white underline transition-colors">
                 Privacy Policy
               </Link>.
             </p>
             <div className="flex items-center gap-4">
-              <Link href="/privacy" className="text-white/50 hover:text-white text-xs transition-colors">
+              <Link href="/privacy" className="text-white/70 hover:text-white text-xs transition-colors">
                 Privacy Policy
               </Link>
-              <Link href="/terms" className="text-white/50 hover:text-white text-xs transition-colors">
+              <Link href="/terms" className="text-white/70 hover:text-white text-xs transition-colors">
                 Terms of Use
               </Link>
             </div>

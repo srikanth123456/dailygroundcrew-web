@@ -112,7 +112,7 @@ export default function HowItWorks() {
               </div>
               {/* Content */}
               <div className="pb-8 pt-1">
-                <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">Step {s.step}</span>
+                <span className="text-xs font-bold text-gray-600 uppercase tracking-widest">Step {s.step}</span>
                 <h3 className="font-bold text-gray-900 mt-0.5">{s.title}</h3>
                 <p className="text-gray-500 text-sm mt-1.5 leading-relaxed">{s.desc}</p>
               </div>

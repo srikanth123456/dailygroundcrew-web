@@ -30,14 +30,11 @@ export default function Hero() {
             </div>
 
             {/* Heading */}
-            <div className="space-y-2">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-primary leading-[1.1] tracking-tight">
-                Powering Every
-              </h1>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight text-gradient">
-                Construction Site
-              </h1>
-            </div>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight">
+              <span className="text-primary">Powering Every</span>
+              <br />
+              <span className="text-gradient">Construction Site</span>
+            </h1>
 
             {/* Image shown here on mobile only */}
             <div className="relative lg:hidden">
@@ -47,6 +44,7 @@ export default function Hero() {
                 height={1000}
                 alt="Construction workers on a building site"
                 className="w-full h-auto rounded-xl"
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 priority
               />
               <div
@@ -130,6 +128,7 @@ export default function Hero() {
                 height={1000}
                 alt="Construction workers on a building site"
                 className="w-full h-auto rounded-xl"
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 priority
               />
             </div>

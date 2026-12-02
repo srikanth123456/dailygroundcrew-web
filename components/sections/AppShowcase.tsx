@@ -47,6 +47,7 @@ export default function AppShowcase() {
                     height={1400}
                     alt="DailyGroundCrew mobile app screenshot"
                     className="w-full h-auto"
+                    sizes="(max-width: 1024px) 100vw, 288px"
                   />
                 </div>
               </div>
