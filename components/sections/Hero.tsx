@@ -75,6 +75,7 @@ export default function Hero() {
               {[
                 "Find verified masons, carpenters, electricians & more",
                 "Site attendance, payments & workforce management",
+                "Buy, rent & sell property — no broker commission",
                 "Construction estimator & calculators — 100% free",
               ].map(item => (
                 <li key={item} className="flex items-start gap-2.5 text-gray-700">
