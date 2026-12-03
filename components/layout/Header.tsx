@@ -6,13 +6,14 @@ import { Menu, X } from "lucide-react";
 import AppImage from "@/components/ui/AppImage";
 import { cn } from "@/lib/utils";
 
-const NAV_LINKS = [
-  { label: "Features",    href: "/#features" },
-  { label: "How It Works",href: "/#how-it-works" },
-  { label: "Toolkit",     href: "/#toolkit" },
-  { label: "Categories",  href: "/#categories" },
-  { label: "About",       href: "/#about" },
-  { label: "Contact",     href: "/#contact" },
+const NAV_LINKS: { label: string; href: string; highlight?: boolean }[] = [
+  { label: "Features",      href: "/#features" },
+  { label: "How It Works",  href: "/#how-it-works" },
+  { label: "Post Property", href: "/#post-property", highlight: true },
+  { label: "Toolkit",       href: "/#toolkit" },
+  { label: "Categories",    href: "/#categories" },
+  { label: "About",         href: "/#about" },
+  { label: "Contact",       href: "/#contact" },
 ];
 
 export default function Header() {
@@ -102,12 +103,16 @@ export default function Header() {
                   onClick={handleNavClick(link.href)}
                   className={cn(
                     "px-3 py-2 text-sm font-medium rounded-lg transition-all duration-200",
-                    activeLink === link.href
+                    link.highlight
+                      ? activeLink === link.href
+                        ? "text-white bg-secondary"
+                        : "text-secondary border border-secondary/40 hover:bg-secondary hover:text-white"
+                      : activeLink === link.href
                       ? "text-secondary bg-secondary-50"
                       : "text-gray-700 hover:text-primary hover:bg-primary-50"
                   )}
                 >
-                  {link.label}
+                  {link.highlight && <span className="mr-1">🏠</span>}{link.label}
                 </Link>
               ))}
             </nav>

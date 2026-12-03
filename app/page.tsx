@@ -24,12 +24,12 @@ export default function Home() {
         <Hero />
         <FeatureStrip />
         <AppShowcase />
+        <PropertyPostGuide />
         <ConstructionToolkit />
         <Estimator />
         <HowItWorks />
         <WorkerCategories />
         <ServicesSection />
-        <PropertyPostGuide />
         <ToolsSection />
         <Testimonials />
         <FAQ />
