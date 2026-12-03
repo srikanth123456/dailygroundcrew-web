@@ -8,6 +8,7 @@ import Estimator          from "@/components/sections/Estimator";
 import HowItWorks         from "@/components/sections/HowItWorks";
 import WorkerCategories   from "@/components/sections/WorkerCategories";
 import ServicesSection    from "@/components/sections/ServicesSection";
+import PropertyPostGuide  from "@/components/sections/PropertyPostGuide";
 import ToolsSection       from "@/components/sections/ToolsSection";
 import Testimonials       from "@/components/sections/Testimonials";
 import FAQ                from "@/components/sections/FAQ";
@@ -28,6 +29,7 @@ export default function Home() {
         <HowItWorks />
         <WorkerCategories />
         <ServicesSection />
+        <PropertyPostGuide />
         <ToolsSection />
         <Testimonials />
         <FAQ />
